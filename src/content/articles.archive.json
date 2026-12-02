@@ -1,8 +1,21 @@
 {
   "source": "https://medium.com/feed/@Tomjosetj31",
   "firstSeenAt": "2026-09-03",
-  "lastSyncedAt": "2026-11-27T15:59:42.809Z",
+  "lastSyncedAt": "2026-12-02T00:58:12.062Z",
   "articles": [
+    {
+      "guid": "https://medium.com/p/34add2834e91",
+      "title": "Why Your AWS Lambda Functions Keep Timing Out Inside a VPC",
+      "url": "https://medium.com/kotaicode/why-your-aws-lambda-functions-keep-timing-out-inside-a-vpc-34add2834e91",
+      "publishedAt": "2026-12-01T04:36:01.000Z",
+      "topics": [
+        "serverless",
+        "aws",
+        "cloud-computing",
+        "aws-lambda",
+        "devops"
+      ]
+    },
     {
       "guid": "https://medium.com/p/68820629783e",
       "title": "VPC Endpoints Won’t Fix Your NAT Gateway Bill. Measuring Will.",
