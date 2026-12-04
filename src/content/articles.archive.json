@@ -1,8 +1,21 @@
 {
   "source": "https://medium.com/feed/@Tomjosetj31",
   "firstSeenAt": "2026-09-03",
-  "lastSyncedAt": "2026-12-03T06:05:06.752Z",
+  "lastSyncedAt": "2026-12-04T14:13:43.430Z",
   "articles": [
+    {
+      "guid": "https://medium.com/p/86686095f4ba",
+      "title": "I Used Argo CD for Years Before I Understood the Reconciliation Loop",
+      "url": "https://medium.com/kotaicode/i-used-argo-cd-for-years-before-i-understood-the-reconciliation-loop-86686095f4ba",
+      "publishedAt": "2026-12-04T04:41:01.000Z",
+      "topics": [
+        "kubernetes",
+        "argo-cd",
+        "devops",
+        "platform-engineering",
+        "gitops"
+      ]
+    },
     {
       "guid": "https://medium.com/p/323a6b6f35a7",
       "title": "Your AI Agents Are a FinOps Problem: Tracking LLM Token Spend on Kubernetes",
