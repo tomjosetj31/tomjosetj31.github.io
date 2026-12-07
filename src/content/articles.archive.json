@@ -1,8 +1,21 @@
 {
   "source": "https://medium.com/feed/@Tomjosetj31",
   "firstSeenAt": "2026-09-03",
-  "lastSyncedAt": "2026-12-04T14:13:43.430Z",
+  "lastSyncedAt": "2026-12-07T18:14:22.721Z",
   "articles": [
+    {
+      "guid": "https://medium.com/p/f4d545fc3dbb",
+      "title": "Ingress-NGINX Has Been Dead for 9 Months. Here’s What Broke When We Migrated to Gateway API",
+      "url": "https://medium.com/kotaicode/ingress-nginx-has-been-dead-for-9-months-heres-what-broke-when-we-migrated-to-gateway-api-f4d545fc3dbb",
+      "publishedAt": "2026-12-07T09:51:01.000Z",
+      "topics": [
+        "software-engineering",
+        "nginx",
+        "devops",
+        "platform-engineering",
+        "kubernetes"
+      ]
+    },
     {
       "guid": "https://medium.com/p/86686095f4ba",
       "title": "I Used Argo CD for Years Before I Understood the Reconciliation Loop",
