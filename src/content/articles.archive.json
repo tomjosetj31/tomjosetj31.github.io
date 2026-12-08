@@ -1,8 +1,21 @@
 {
   "source": "https://medium.com/feed/@Tomjosetj31",
   "firstSeenAt": "2026-09-03",
-  "lastSyncedAt": "2026-12-07T18:14:22.721Z",
+  "lastSyncedAt": "2026-12-08T17:33:54.124Z",
   "articles": [
+    {
+      "guid": "https://medium.com/p/3ff459222328",
+      "title": "Kubernetes 1.37: The Changes Platform Engineers Actually Need to Act On",
+      "url": "https://medium.com/kotaicode/kubernetes-1-37-the-changes-platform-engineers-actually-need-to-act-on-3ff459222328",
+      "publishedAt": "2026-12-08T04:41:01.000Z",
+      "topics": [
+        "devops",
+        "platform-engineering",
+        "cloud-native",
+        "cloud-computing",
+        "kubernetes"
+      ]
+    },
     {
       "guid": "https://medium.com/p/f4d545fc3dbb",
       "title": "Ingress-NGINX Has Been Dead for 9 Months. Here’s What Broke When We Migrated to Gateway API",
