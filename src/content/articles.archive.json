@@ -1,8 +1,21 @@
 {
   "source": "https://medium.com/feed/@Tomjosetj31",
   "firstSeenAt": "2026-09-03",
-  "lastSyncedAt": "2026-12-08T17:33:54.124Z",
+  "lastSyncedAt": "2026-12-10T21:51:44.909Z",
   "articles": [
+    {
+      "guid": "https://medium.com/p/2b700d2b06a5",
+      "title": "Why Argo CD Gets Slow at 1,000 Applications (and What Actually Fixes It)",
+      "url": "https://medium.com/kotaicode/why-argo-cd-gets-slow-at-1-000-applications-and-what-actually-fixes-it-2b700d2b06a5",
+      "publishedAt": "2026-12-10T04:41:01.000Z",
+      "topics": [
+        "argo-cd",
+        "gitops",
+        "kubernetes",
+        "devops",
+        "cloud-computing"
+      ]
+    },
     {
       "guid": "https://medium.com/p/3ff459222328",
       "title": "Kubernetes 1.37: The Changes Platform Engineers Actually Need to Act On",
