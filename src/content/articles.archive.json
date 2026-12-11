@@ -1,8 +1,21 @@
 {
   "source": "https://medium.com/feed/@Tomjosetj31",
   "firstSeenAt": "2026-09-03",
-  "lastSyncedAt": "2026-12-10T21:51:44.909Z",
+  "lastSyncedAt": "2026-12-11T22:45:55.231Z",
   "articles": [
+    {
+      "guid": "https://medium.com/p/543893a5946c",
+      "title": "The DevOps Skills That Matter in 2027 (and 5 You Can Stop Learning)",
+      "url": "https://medium.com/kotaicode/the-devops-skills-that-matter-in-2027-and-5-you-can-stop-learning-543893a5946c",
+      "publishedAt": "2026-12-11T04:36:01.000Z",
+      "topics": [
+        "devops",
+        "artificial-intelligence",
+        "platform-engineering",
+        "kubernetes",
+        "career-advice"
+      ]
+    },
     {
       "guid": "https://medium.com/p/2b700d2b06a5",
       "title": "Why Argo CD Gets Slow at 1,000 Applications (and What Actually Fixes It)",
