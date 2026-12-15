@@ -1,8 +1,21 @@
 {
   "source": "https://medium.com/feed/@Tomjosetj31",
   "firstSeenAt": "2026-09-03",
-  "lastSyncedAt": "2026-12-11T22:45:55.231Z",
+  "lastSyncedAt": "2026-12-15T00:15:53.947Z",
   "articles": [
+    {
+      "guid": "https://medium.com/p/ba534c688f5f",
+      "title": "Your AI Agent and Argo CD Are Fighting Over Production",
+      "url": "https://medium.com/kotaicode/your-ai-agent-and-argo-cd-are-fighting-over-production-ba534c688f5f",
+      "publishedAt": "2026-12-14T08:31:01.000Z",
+      "topics": [
+        "argo-cd",
+        "gitops",
+        "devops",
+        "ai-agent",
+        "kubernetes"
+      ]
+    },
     {
       "guid": "https://medium.com/p/543893a5946c",
       "title": "The DevOps Skills That Matter in 2027 (and 5 You Can Stop Learning)",
