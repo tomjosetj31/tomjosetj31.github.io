@@ -1,8 +1,21 @@
 {
   "source": "https://medium.com/feed/@Tomjosetj31",
   "firstSeenAt": "2026-09-03",
-  "lastSyncedAt": "2026-12-16T01:50:14.280Z",
+  "lastSyncedAt": "2026-12-16T16:38:00.997Z",
   "articles": [
+    {
+      "guid": "https://medium.com/p/e545c01c439e",
+      "title": "Kubernetes System Design Interview: Deploy 500 Microservices With Zero Downtime",
+      "url": "https://medium.com/kotaicode/kubernetes-system-design-interview-deploy-500-microservices-with-zero-downtime-e545c01c439e",
+      "publishedAt": "2026-12-16T04:46:01.000Z",
+      "topics": [
+        "devops",
+        "platform-engineering",
+        "microservices",
+        "kubernetes",
+        "system-design-interview"
+      ]
+    },
     {
       "guid": "https://medium.com/p/2d7c9710e54c",
       "title": "Azure and Meta Both Went Down in One Weekend. Here’s What It Looked Like From the DevOps Seat",
