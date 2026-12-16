@@ -1,8 +1,21 @@
 {
   "source": "https://medium.com/feed/@Tomjosetj31",
   "firstSeenAt": "2026-09-03",
-  "lastSyncedAt": "2026-12-15T00:15:53.947Z",
+  "lastSyncedAt": "2026-12-16T01:50:14.280Z",
   "articles": [
+    {
+      "guid": "https://medium.com/p/2d7c9710e54c",
+      "title": "Azure and Meta Both Went Down in One Weekend. Here’s What It Looked Like From the DevOps Seat",
+      "url": "https://medium.com/kotaicode/azure-and-meta-both-went-down-in-one-weekend-heres-what-it-looked-like-from-the-devops-seat-2d7c9710e54c",
+      "publishedAt": "2026-12-15T04:41:01.000Z",
+      "topics": [
+        "incident-response",
+        "azure",
+        "devops",
+        "site-reliability-engineer",
+        "cloud-computing"
+      ]
+    },
     {
       "guid": "https://medium.com/p/ba534c688f5f",
       "title": "Your AI Agent and Argo CD Are Fighting Over Production",
