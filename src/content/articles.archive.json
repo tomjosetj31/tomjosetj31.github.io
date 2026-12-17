@@ -1,8 +1,21 @@
 {
   "source": "https://medium.com/feed/@Tomjosetj31",
   "firstSeenAt": "2026-09-03",
-  "lastSyncedAt": "2026-12-16T16:38:00.997Z",
+  "lastSyncedAt": "2026-12-17T12:15:28.126Z",
   "articles": [
+    {
+      "guid": "https://medium.com/p/c83102f20951",
+      "title": "Claude Code for DevOps Engineers: The Setup I’d Use on a Kubernetes Platform",
+      "url": "https://medium.com/kotaicode/claude-code-for-devops-engineers-the-setup-id-use-on-a-kubernetes-platform-c83102f20951",
+      "publishedAt": "2026-12-17T04:41:01.000Z",
+      "topics": [
+        "platform-engineering",
+        "devops",
+        "claude-code",
+        "ai-agent",
+        "kubernetes"
+      ]
+    },
     {
       "guid": "https://medium.com/p/e545c01c439e",
       "title": "Kubernetes System Design Interview: Deploy 500 Microservices With Zero Downtime",
