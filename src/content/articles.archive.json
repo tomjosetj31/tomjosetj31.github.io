@@ -1,8 +1,21 @@
 {
   "source": "https://medium.com/feed/@Tomjosetj31",
   "firstSeenAt": "2026-09-03",
-  "lastSyncedAt": "2026-12-22T13:21:41.466Z",
+  "lastSyncedAt": "2026-12-29T14:26:21.919Z",
   "articles": [
+    {
+      "guid": "https://medium.com/p/b9eaa65e6e59",
+      "title": "I Asked AI for 10 Production Kubernetes Manifests. The YAML Wasn’t the Problem",
+      "url": "https://medium.com/kotaicode/i-asked-ai-for-10-production-kubernetes-manifests-the-yaml-wasnt-the-problem-b9eaa65e6e59",
+      "publishedAt": "2026-12-29T04:31:02.000Z",
+      "topics": [
+        "devops",
+        "claude",
+        "artificial-intelligence",
+        "kubernetes",
+        "platform-engineering"
+      ]
+    },
     {
       "guid": "https://medium.com/p/38dbdca507c8",
       "title": "kubectl apply Said “configured”. Your App Still Isn’t Running",
